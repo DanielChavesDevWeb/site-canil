@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canil Doces Animais – Ajude a Transformar Vidas em Porto Seguro</title>
+
+  <!-- SEO -->
+  <meta name="description" content="O Canil Doces Animais resgata e cuida de cães em Porto Seguro – BA. Sua doação via PIX transforma vidas. Ajude agora!" />
+  <meta name="keywords" content="canil, doação, cães resgatados, Porto Seguro, ONG, animais, Doces Animais" />
+  <meta name="author" content="Canil Doces Animais" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Canil Doces Animais – Ajude a Transformar Vidas" />
+  <meta property="og:description" content="Cada doação alimenta, vacina e cuida de um cão resgatado em Porto Seguro – BA. Doe via PIX e mude uma vida hoje." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1200&q=80" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- QR Code lib -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ NOISE OVERLAY ░░ -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ░░ BACK TO TOP ░░ -->
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ░░ WHATSAPP FLOAT ░░ -->
+  <a href="https://wa.me/5573999999999?text=Olá! Quero saber mais sobre o Canil Doces Animais e como posso ajudar!" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#" class="nav-logo">
+        <span class="logo-paw"><i class="fa-solid fa-paw"></i></span>
+        <span class="logo-text">Doces <em>Animais</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#como-ajuda">Como Ajuda</a></li>
+        <li><a href="#meta">Meta</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#transparencia">Transparência</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#doacao" class="nav-cta">Doar Agora</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1600&q=85&auto=format&fit=crop" alt="Cão resgatado feliz" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Paw prints decoration -->
+    <div class="paw-deco paw-1" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="paw-deco paw-2" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="paw-deco paw-3" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+
+    <div class="hero-content container">
+      <div class="hero-badge reveal">
+        <i class="fa-solid fa-heart"></i>
+        <span>Canil Doces Animais · Porto Seguro, BA</span>
+      </div>
+      <h1 class="hero-title reveal delay-1">
+        Ajude a transformar a<br />
+        <em>vida de cães resgatados</em>
+      </h1>
+      <p class="hero-sub reveal delay-2">
+        Cada doação alimenta, vacina e cuida de um cão que merece uma segunda chance.
+        Juntos, podemos fazer a diferença.
+      </p>
+      <div class="hero-actions reveal delay-3">
+        <a href="#doacao" class="btn btn-primary btn-lg pulse-btn">
+          <i class="fa-solid fa-heart"></i>
+          Quero Doar Agora
+        </a>
+        <a href="#sobre" class="btn btn-ghost btn-lg">
+          Conheça o Canil <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Mini stats -->
+      <div class="hero-stats reveal delay-4">
+        <div class="hstat">
+          <span class="hstat-num" data-target="87">0</span>
+          <span class="hstat-label">Cães Resgatados</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="34">0</span>
+          <span class="hstat-label">Adotados</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="12">0</span>
+          <span class="hstat-label">Anos de Missão</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Role para baixo</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SOBRE
+  ═══════════════════════════════════════ -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <!-- Image column -->
+        <div class="sobre-img-col reveal">
+          <div class="sobre-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700&q=80&auto=format&fit=crop" alt="Neide com os cães" class="sobre-img" />
+            <div class="sobre-img-badge">
+              <i class="fa-solid fa-award"></i>
+              <span>12 anos<br/>de amor</span>
+            </div>
+          </div>
+        </div>
+        <!-- Text column -->
+        <div class="sobre-text reveal delay-1">
+          <div class="section-label"><i class="fa-solid fa-paw"></i> Nossa História</div>
+          <h2 class="section-title">O Canil <em>Doces Animais</em></h2>
+          <p>Fundado há mais de uma década pela <strong>Neide Maria Da Silva</strong>, o Canil Doces Animais nasceu de um ato simples de amor: acolher um cão abandonado nas ruas de Porto Seguro.</p>
+          <p>O que começou com um resgate se tornou uma missão de vida. Hoje o canil abriga dezenas de cães que aguardam uma família amorosa, recebendo alimentação, cuidados veterinários e muito carinho enquanto esperam.</p>
+
+          <div class="mvv-grid">
+            <div class="mvv-card">
+              <i class="fa-solid fa-bullseye"></i>
+              <h4>Missão</h4>
+              <p>Resgatar, tratar e encontrar lares amorosos para cães em situação de abandono.</p>
+            </div>
+            <div class="mvv-card">
+              <i class="fa-solid fa-eye"></i>
+              <h4>Visão</h4>
+              <p>Um mundo onde nenhum cão dorme na rua sem amor, abrigo e cuidado.</p>
+            </div>
+            <div class="mvv-card">
+              <i class="fa-solid fa-heart"></i>
+              <h4>Valores</h4>
+              <p>Amor, empatia, responsabilidade e transparência em cada ação.</p>
+            </div>
+          </div>
+
+          <div class="responsavel-card">
+            <div class="resp-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+              <strong>Neide Maria Da Silva</strong>
+              <span>Fundadora & Responsável · Porto Seguro, BA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       COMO SUA DOAÇÃO AJUDA
+  ═══════════════════════════════════════ -->
+  <section class="section como-ajuda" id="como-ajuda">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label"><i class="fa-solid fa-hand-holding-heart"></i> Impacto Real</div>
+        <h2 class="section-title">Como sua doação <em>transforma vidas</em></h2>
+        <p class="section-sub">Cada real doado vai direto para os cuidados dos nossos resgatados.</p>
+      </div>
+
+      <div class="ajuda-grid">
+        <div class="ajuda-card reveal">
+          <div class="ajuda-icon" style="--c:#2ecc71">
+            <i class="fa-solid fa-bowl-food"></i>
+          </div>
+          <h3>Alimentação</h3>
+          <p>Ração de qualidade, petiscos e alimentação especial para cães em tratamento. Cada cão recebe até 3 refeições por dia.</p>
+          <div class="ajuda-tag">Essencial</div>
+        </div>
+        <div class="ajuda-card reveal delay-1">
+          <div class="ajuda-icon" style="--c:#3498db">
+            <i class="fa-solid fa-pills"></i>
+          </div>
+          <h3>Medicamentos</h3>
+          <p>Antiparasitários, antibióticos, anti-inflamatórios e tratamentos específicos para cada condição de saúde.</p>
+          <div class="ajuda-tag">Urgente</div>
+        </div>
+        <div class="ajuda-card reveal delay-2">
+          <div class="ajuda-icon" style="--c:#e67e22">
+            <i class="fa-solid fa-stethoscope"></i>
+          </div>
+          <h3>Consultas Veterinárias</h3>
+          <p>Acompanhamento profissional regular, cirurgias de emergência e cuidados pós-operatórios para recuperação total.</p>
+          <div class="ajuda-tag">Prioritário</div>
+        </div>
+        <div class="ajuda-card reveal delay-1">
+          <div class="ajuda-icon" style="--c:#9b59b6">
+            <i class="fa-solid fa-syringe"></i>
+          </div>
+          <h3>Vacinação</h3>
+          <p>Vacinas essenciais para prevenção de doenças graves como cinomose, parvovirose e raiva. Saúde em primeiro lugar.</p>
+          <div class="ajuda-tag">Prevenção</div>
+        </div>
+        <div class="ajuda-card reveal delay-2">
+          <div class="ajuda-icon" style="--c:#1abc9c">
+            <i class="fa-solid fa-soap"></i>
+          </div>
+          <h3>Higiene & Manutenção</h3>
+          <p>Banho, tosa, produtos sanitários, limpeza do canil e equipamentos de conforto para o bem-estar coletivo.</p>
+          <div class="ajuda-tag">Bem-estar</div>
+        </div>
+        <div class="ajuda-card reveal delay-3">
+          <div class="ajuda-icon" style="--c:#e74c3c">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3>Estrutura do Canil</h3>
+          <p>Manutenção das instalações, casinhas, bebedouros, brinquedos e um ambiente seguro e acolhedor para todos.</p>
+          <div class="ajuda-tag">Infraestrutura</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       META DE ARRECADAÇÃO
+  ═══════════════════════════════════════ -->
+  <section class="section meta-section" id="meta">
+    <div class="container">
+      <div class="meta-card reveal">
+        <div class="meta-header">
+          <div class="section-label light"><i class="fa-solid fa-chart-line"></i> Meta de Arrecadação</div>
+          <h2 class="section-title light">Cada doação <em>conta</em></h2>
+        </div>
+
+        <div class="meta-body">
+          <div class="meta-numbers">
+            <div class="meta-num-item">
+              <span class="meta-label">Arrecadado</span>
+              <!-- EDITE AQUI: valor arrecadado em reais -->
+              <span class="meta-value green" id="valorArrecadado">R$ 4.280,00</span>
+            </div>
+            <div class="meta-num-item text-right">
+              <span class="meta-label">Meta</span>
+              <!-- EDITE AQUI: meta total em reais -->
+              <span class="meta-value" id="valorMeta">R$ 10.000,00</span>
+            </div>
+          </div>
+
+          <!-- EDITE AQUI: porcentagem (arrecadado/meta * 100) -->
+          <div class="progress-wrap">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill" data-percent="43"></div>
+            </div>
+            <div class="progress-labels">
+              <span id="progressPercent">43%</span>
+              <span>da meta atingida</span>
+            </div>
+          </div>
+
+          <div class="meta-doacoes">
+            <div class="meta-doadores">
+              <div class="doadores-avatars">
+                <span class="dav" style="background:#2ecc71">A</span>
+                <span class="dav" style="background:#3498db">M</span>
+                <span class="dav" style="background:#e74c3c">J</span>
+                <span class="dav" style="background:#9b59b6">R</span>
+                <span class="dav" style="background:#f39c12">+</span>
+              </div>
+              <span>
+                <strong class="counter" data-target="142">0</strong> pessoas já doaram
+              </span>
+            </div>
+            <a href="#doacao" class="btn btn-primary">
+              <i class="fa-solid fa-heart"></i> Quero Fazer Parte
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       GALERIA
+  ═══════════════════════════════════════ -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label"><i class="fa-solid fa-camera"></i> Nossos Resgatados</div>
+        <h2 class="section-title">Conheça alguns dos nossos <em>pelotinhos</em></h2>
+        <p class="section-sub">Cada rosto tem uma história. Todos merecem um lar cheio de amor.</p>
+      </div>
+
+      <div class="galeria-grid">
+        <div class="galeria-item reveal" data-nome="Thor" data-desc="Resgatado após abandono, hoje cheio de vida e esperando sua família.">
+          <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?w=600&q=80&auto=format&fit=crop" alt="Thor - cão resgatado" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Thor</span>
+            <span class="g-status disponivel">Disponível para adoção</span>
+          </div>
+        </div>
+        <div class="galeria-item reveal delay-1" data-nome="Mel" data-desc="Chegou desnutrida, mas com muito amor voltou a ser a cadelinha alegre que é hoje.">
+          <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?w=600&q=80&auto=format&fit=crop" alt="Mel - cadela resgatada" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Mel</span>
+            <span class="g-status disponivel">Disponível para adoção</span>
+          </div>
+        </div>
+        <div class="galeria-item galeria-item--tall reveal delay-2" data-nome="Bob" data-desc="O mais animado do canil! Bob já está vacinado e castrado, pronto para um novo lar.">
+          <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=600&q=80&auto=format&fit=crop" alt="Bob - cão para adoção" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Bob</span>
+            <span class="g-status em-tratamento">Em tratamento</span>
+          </div>
+        </div>
+        <div class="galeria-item reveal delay-1" data-nome="Luna" data-desc="Luna foi resgatada de maus-tratos e hoje distribui amor a quem chega perto.">
+          <img src="https://images.unsplash.com/photo-1588943211346-0908a1fb0b01?w=600&q=80&auto=format&fit=crop" alt="Luna - cachorra resgatada" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Luna</span>
+            <span class="g-status disponivel">Disponível para adoção</span>
+          </div>
+        </div>
+        <div class="galeria-item galeria-item--wide reveal delay-2" data-nome="Pipoca" data-desc="Pipoca e seus irmãozinhos chegaram filhotinhos. Hoje estão saudáveis e prontos!">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80&auto=format&fit=crop" alt="Pipoca e amigos" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Pipoca e amigos</span>
+            <span class="g-status disponivel">Disponíveis para adoção</span>
+          </div>
+        </div>
+        <div class="galeria-item reveal delay-3" data-nome="Rex" data-desc="Rex é o mais calmo e companheiro. Perfeito para famílias com crianças.">
+          <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=600&q=80&auto=format&fit=crop" alt="Rex - cão dócil" loading="lazy" />
+          <div class="galeria-overlay">
+            <span class="g-nome">Rex</span>
+            <span class="g-status adotado">Adotado 🎉</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="galeria-cta reveal">
+        <p>Tem interesse em adotar? Entre em contato pelo WhatsApp!</p>
+        <a href="https://wa.me/5573999999999?text=Olá! Tenho interesse em adotar um dos cães do Canil Doces Animais!" target="_blank" class="btn btn-primary">
+          <i class="fa-brands fa-whatsapp"></i> Quero Adotar
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal galeria -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-info">
+        <h3 id="modalNome"></h3>
+        <p id="modalDesc"></p>
+        <a href="#doacao" class="btn btn-primary" onclick="document.getElementById('modalOverlay').classList.remove('active')">
+          <i class="fa-solid fa-heart"></i> Ajudar este cão
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       DEPOIMENTOS
+  ═══════════════════════════════════════ -->
+  <section class="section depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label"><i class="fa-solid fa-quote-left"></i> Depoimentos</div>
+        <h2 class="section-title">Vozes que <em>apoiam</em> a nossa causa</h2>
+      </div>
+
+      <div class="depo-slider-wrap">
+        <div class="depo-slider" id="depoSlider">
+          <div class="depo-card">
+            <div class="depo-stars">★★★★★</div>
+            <p>"Adotei a Luna há 8 meses e não imagino minha vida sem ela. A Neide fez um trabalho incrível cuidando dela até o dia da adoção. Todo o suporte foi perfeito!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar" style="background:#2ecc71">AM</div>
+              <div>
+                <strong>Ana Maria Santos</strong>
+                <span>Mãe adotiva da Luna · Porto Seguro</span>
+              </div>
+            </div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars">★★★★★</div>
+            <p>"Faço doação mensalmente para o Canil Doces Animais. A transparência da Neide me dá total confiança. Ela sempre compartilha fotos e atualizações dos cães. Gratidão!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar" style="background:#3498db">CR</div>
+              <div>
+                <strong>Carlos Roberto Lima</strong>
+                <span>Doador mensal · Salvador, BA</span>
+              </div>
+            </div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars">★★★★★</div>
+            <p>"Sou voluntária do canil há 2 anos. O trabalho da Neide é de tirar o chapéu. Com poucos recursos ela faz milagres e nunca deixa um cão sem cuidado. Precisa de mais apoio!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar" style="background:#e74c3c">JP</div>
+              <div>
+                <strong>Juliana Pereira</strong>
+                <span>Voluntária · Porto Seguro, BA</span>
+              </div>
+            </div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars">★★★★★</div>
+            <p>"Doei para o canil após ver um post no Instagram. Fiquei emocionado com o trabalho. O Bob que apareceu no post já foi vacinado e está se recuperando. Vale muito a pena ajudar!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar" style="background:#9b59b6">MO</div>
+              <div>
+                <strong>Marcos Oliveira</strong>
+                <span>Apoiador · Eunápolis, BA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="depo-controls">
+          <button class="depo-btn" id="depoPrev"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="depo-dots" id="depoDots"></div>
+          <button class="depo-btn" id="depoNext"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TRANSPARÊNCIA
+  ═══════════════════════════════════════ -->
+  <section class="section transparencia" id="transparencia">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label"><i class="fa-solid fa-scale-balanced"></i> Transparência</div>
+        <h2 class="section-title">Como usamos <em>cada centavo</em></h2>
+        <p class="section-sub">Acreditamos que confiança se constrói com clareza. Veja onde vai cada doação.</p>
+      </div>
+
+      <div class="transp-grid">
+        <!-- Gráfico visual -->
+        <div class="transp-chart reveal">
+          <h3>Distribuição dos recursos</h3>
+          <div class="chart-bars">
+            <div class="chart-item">
+              <span class="chart-label">Alimentação</span>
+              <div class="chart-bar-wrap">
+                <div class="chart-bar-fill" style="--w:40%;--c:#2ecc71"></div>
+              </div>
+              <span class="chart-pct">40%</span>
+            </div>
+            <div class="chart-item">
+              <span class="chart-label">Veterinário</span>
+              <div class="chart-bar-wrap">
+                <div class="chart-bar-fill" style="--w:30%;--c:#3498db"></div>
+              </div>
+              <span class="chart-pct">30%</span>
+            </div>
+            <div class="chart-item">
+              <span class="chart-label">Medicamentos</span>
+              <div class="chart-bar-wrap">
+                <div class="chart-bar-fill" style="--w:15%;--c:#9b59b6"></div>
+              </div>
+              <span class="chart-pct">15%</span>
+            </div>
+            <div class="chart-item">
+              <span class="chart-label">Higiene</span>
+              <div class="chart-bar-wrap">
+                <div class="chart-bar-fill" style="--w:10%;--c:#f39c12"></div>
+              </div>
+              <span class="chart-pct">10%</span>
+            </div>
+            <div class="chart-item">
+              <span class="chart-label">Infraestrutura</span>
+              <div class="chart-bar-wrap">
+                <div class="chart-bar-fill" style="--w:5%;--c:#e74c3c"></div>
+              </div>
+              <span class="chart-pct">5%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabela -->
+        <div class="transp-table reveal delay-1">
+          <h3>Prestação de contas – Exemplo</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Mês</th>
+                  <th>Arrecadado</th>
+                  <th>Gasto</th>
+                  <th>Saldo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Abril/2025</td>
+                  <td class="green">R$ 1.850</td>
+                  <td class="red">R$ 1.720</td>
+                  <td>R$ 130</td>
+                </tr>
+                <tr>
+                  <td>Março/2025</td>
+                  <td class="green">R$ 1.200</td>
+                  <td class="red">R$ 1.180</td>
+                  <td>R$ 20</td>
+                </tr>
+                <tr>
+                  <td>Fevereiro/2025</td>
+                  <td class="green">R$ 980</td>
+                  <td class="red">R$ 960</td>
+                  <td>R$ 20</td>
+                </tr>
+                <tr>
+                  <td>Janeiro/2025</td>
+                  <td class="green">R$ 750</td>
+                  <td class="red">R$ 750</td>
+                  <td>R$ 0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note"><i class="fa-solid fa-circle-info"></i> Dados ilustrativos. Comprovantes disponíveis mediante solicitação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       DOAÇÃO (PIX)
+  ═══════════════════════════════════════ -->
+  <section class="section doacao" id="doacao">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label light"><i class="fa-solid fa-pix"></i> Doe via PIX</div>
+        <h2 class="section-title light">Uma doação simples,<br/><em>um impacto enorme</em></h2>
+        <p class="section-sub light">Doe o valor que puder. Cada contribuição faz diferença real na vida dos nossos cães.</p>
+      </div>
+
+      <div class="doacao-grid">
+        <!-- Valores sugeridos -->
+        <div class="doacao-valores reveal">
+          <h3>Sugestões de valor</h3>
+          <div class="valores-grid">
+            <button class="valor-btn" data-valor="10">R$ 10<span>1 kg de ração</span></button>
+            <button class="valor-btn" data-valor="25">R$ 25<span>Antiparasitário</span></button>
+            <button class="valor-btn valor-destaque" data-valor="50">R$ 50<span>Consulta vet.</span></button>
+            <button class="valor-btn" data-valor="100">R$ 100<span>Vacina completa</span></button>
+            <button class="valor-btn" data-valor="200">R$ 200<span>Castração</span></button>
+            <button class="valor-btn" data-valor="outro">Outro valor<span>Você decide</span></button>
+          </div>
+        </div>
+
+        <!-- PIX box -->
+        <div class="pix-box reveal delay-1">
+          <div class="pix-header">
+            <div class="pix-logo">
+              <i class="fa-brands fa-pix"></i> PIX
+            </div>
+            <span class="pix-seguro"><i class="fa-solid fa-lock"></i> Seguro & Instantâneo</span>
+          </div>
+
+          <div class="pix-qr" id="qrCode"></div>
+          <p class="pix-scan">Escaneie ou copie a chave abaixo</p>
+
+          <div class="pix-chave-wrap">
+            <div class="pix-chave">
+              <i class="fa-solid fa-envelope"></i>
+              <span id="pixKey">neidecanildocesanimais@gmail.com</span>
+            </div>
+            <button class="btn-copy" id="btnCopy" onclick="copiarPix()">
+              <i class="fa-regular fa-copy"></i> Copiar
+            </button>
+          </div>
+
+          <div class="pix-favorecido">
+            <i class="fa-solid fa-user-check"></i>
+            Favorecido: <strong>Neide Maria Da Silva</strong>
+          </div>
+
+          <div class="pix-toast" id="pixToast">
+            <i class="fa-solid fa-circle-check"></i>
+            Chave PIX copiada! Obrigada pela sua doação! 🐾
+          </div>
+
+          <div class="pix-urgencia">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Os cães precisam de você hoje. Cada doação é processada em segundos!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agradecimento -->
+      <div class="agradecimento reveal">
+        <div class="agradecimento-inner">
+          <span class="agr-icon">🐾</span>
+          <p>"Cada contribuição, grande ou pequena, representa alimentação, saúde e esperança para um cão que só precisa de amor. Em nome de todos os nossos resgatados: muito obrigada!"</p>
+          <strong>— Neide Maria Da Silva, fundadora do Canil Doces Animais</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTATO
+  ═══════════════════════════════════════ -->
+  <section class="section contato" id="contato">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-label"><i class="fa-solid fa-envelope"></i> Fale Conosco</div>
+        <h2 class="section-title">Entre em <em>contato</em></h2>
+        <p class="section-sub">Dúvidas, doações, adoção ou voluntariado — estamos aqui!</p>
+      </div>
+
+      <div class="contato-grid">
+        <!-- Info -->
+        <div class="contato-info reveal">
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><i class="fa-solid fa-user"></i></div>
+            <div>
+              <strong>Responsável</strong>
+              <span>Neide Maria Da Silva</span>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Localização</strong>
+              <span>Porto Seguro – Bahia, Brasil</span>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>E-mail / PIX</strong>
+              <span>neidecanildocesanimais@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://wa.me/5573999999999" target="_blank" class="social-btn whatsapp" title="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/doceanimaiscanil" target="_blank" class="social-btn instagram" title="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com/doceanimaiscanil" target="_blank" class="social-btn facebook" title="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="contato-form reveal delay-1">
+          <form id="contatoForm" onsubmit="enviarFormulario(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Seu nome</label>
+                <input type="text" placeholder="Como devemos te chamar?" required />
+              </div>
+              <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Assunto</label>
+              <select>
+                <option value="">Selecione...</option>
+                <option>Quero fazer uma doação</option>
+                <option>Quero adotar um cão</option>
+                <option>Quero ser voluntário</option>
+                <option>Tenho uma dúvida</option>
+                <option>Outro assunto</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mensagem</label>
+              <textarea rows="4" placeholder="Conte-nos como você quer ajudar ou tire suas dúvidas..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <strong>Mensagem enviada!</strong>
+            <p>Obrigada pelo contato! Retornaremos em breve. 🐾</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-waves" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25"></path>
+        <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5"></path>
+        <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"></path>
+      </svg>
+    </div>
+
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">
+          <i class="fa-solid fa-paw"></i> Doces Animais
+        </a>
+        <p>Resgatando vidas, espalhando amor.<br/>Porto Seguro – Bahia, Brasil.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/5573999999999" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://instagram.com/doceanimaiscanil" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com/doceanimaiscanil" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre o Canil</a></li>
+          <li><a href="#como-ajuda">Como Ajuda</a></li>
+          <li><a href="#meta">Meta de Arrecadação</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#transparencia">Transparência</a></li>
+          <li><a href="#doacao">Fazer Doação</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-pix">
+        <h4>Doe via PIX</h4>
+        <p>Chave PIX:</p>
+        <strong>neidecanildocesanimais<br/>@gmail.com</strong>
+        <p class="mt-sm">Favorecido:</p>
+        <strong>Neide Maria Da Silva</strong>
+        <button class="btn btn-sm btn-outline mt-sm" onclick="copiarPix()">
+          <i class="fa-regular fa-copy"></i> Copiar Chave PIX
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 Canil Doces Animais · Todos os direitos reservados.</p>
+        <p class="footer-phrase">
+          <i class="fa-solid fa-heart"></i>
+          Cada contribuição ajuda a oferecer uma vida melhor para nossos cães.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
